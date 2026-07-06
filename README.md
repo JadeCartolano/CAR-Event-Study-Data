@@ -3,4 +3,4 @@ This repository contains the dataset for an event study measuring the stock-mark
 
 Each "event" is a reported breach for a publicly traded firm. 
 
-This final datasat includes 226 events, with abnormal returns for trading days −3 to +31 around each announcement.
+This final dataset includes 226 events, with abnormal returns for trading days −3 to +31 around each announcement.
